@@ -2,21 +2,27 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<title>צרו קשר | מערכת השמש בתמרת</title>
-<meta name="description" content="שלחו לנו הודעה, משוב או תמונה מהמסע במערכת השמש בתמרת.">
+<title>שדרו לנו אות מהמסע | מיצג מערכת השמש בתמרת</title>
+<meta name="description" content="שלחו לנו הודעה, משוב או שאלה על מיצג מערכת השמש בתמרת.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body data-view="contact">
 <div class="bg"></div>
-<div class="bar top"><a class="name" href="../index.html">מערכת השמש בתמרת</a><a href="../visit/index.html">מידע למבקרים</a></div>
-<main class="page"><h1>שדרו לנו אות מהמסע</h1>
-<p>ספרו לנו איך היה, שלחו תמונה, או שאלו שאלה.</p>
-<div class="ph">כתובת המייל תתווסף כאן. בהמשך אפשר לעבור לטופס.</div>
-</main>
-<nav class="foot"><a href="../index.html">המסע</a><a href="../visit/index.html">מידע למבקרים</a><a href="../about/index.html">אודות</a><a href="../contact/index.html">צרו קשר</a></nav>
+<div class="bar top"><a class="name" href="../index.html">מיצג מערכת השמש בתמרת</a><span class="pills"><a class="pill" href="../visit/index.html">מידע למבקרים</a><a class="pill wideonly" href="../contact/index.html">צרו קשר</a></span></div>
+<div id="v-contact"><div class="cwrap"><h1>שדרו לנו אות מהמסע</h1>
+<p class="cl">ספרו לנו איך היה, או שאלו שאלה. נשמח להיות בקשר!</p>
+<form id="cf" novalidate>
+<div class="hp" aria-hidden="true"><label>אל תמלאו שדה זה<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<label>שם<input name="name" required autocomplete="name"></label>
+<label>כתובת מייל<input name="email" type="email" required autocomplete="email" dir="ltr" style="text-align:right"></label>
+<label>תוכן ההודעה<textarea name="msg" rows="6" required></textarea></label>
+<button class="btn send" type="submit">שליחה</button>
+<div class="err" id="cerr" hidden>אנא מלאו שם, כתובת מייל והודעה.</div></form>
+<div id="thanks" hidden><h2>תודה!</h2><p>נתראה בקרוב במערכת השמש</p></div></div><nav class="foot"><a href="../index.html">המסע</a><a href="../visit/index.html">מידע למבקרים</a><a href="../contact/index.html">צרו קשר</a></nav><div class="sunset" aria-hidden="true"></div></div>
+<script src="../site.js"></script>
 </body>
 </html>

@@ -1,5 +1,7 @@
-# מערכת השמש בתמרת
+# מיצג מערכת השמש בתמרת
 
-אתר סטטי (HTML, CSS, JS בלי בנייה). לפרסום: Cloudflare Pages, ספריית שורש `/`.
+אתר סטטי (HTML, CSS, JS, בלי שלב בנייה). נפרס ב-Cloudflare.
 
-לפני החשיפה: למחוק את `Disallow: /` מ-robots.txt ואת תגיות `noindex` מכל הדפים, ולהוסיף sitemap.xml.
+עמודים: `index.html` (המסע), `visit/` (על המיצג ומידע למבקרים), `contact/` (טופס).
+
+לפני החשיפה: למחוק את `Disallow: /` מ-robots.txt, להסיר את `<meta name="robots" content="noindex,nofollow">` מכל הדפים, ולהוסיף sitemap.xml.
